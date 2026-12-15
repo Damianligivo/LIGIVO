@@ -5,8 +5,7 @@ const state = {
   matchLeague: "epl",
   tableLeague: "epl",
   date: new Date().toLocaleDateString("en-CA"),
-  table: [],
-  standingsData: null,
+  table: AAAA
   clubs: [],
   selectedClub: null,
   selectedPlayers: []
