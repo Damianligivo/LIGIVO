@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#07111f">
+<meta name="description" content="LIGIVO - wyniki, terminarze, tabele i statystyki piłkarskie.">
+<title>LIGIVO | Piłka nożna w jednym miejscu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"><script src="/script.js" defer></script>
+</head>
+<body>
+<div class="topline"><div class="container topline-inner"><span>PORTAL PIŁKARSKI</span><span id="today-label">CENTRUM FUTBOLU</span></div></div>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="#home"><span class="brand-mark">L</span><span>LIGI<span class="brand-gold">VO</span></span></a>
+<button class="mobile-menu" id="mobile-menu" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+<nav class="main-nav" id="main-nav"><a class="active" href="#home">Start</a><a href="#matches">Mecze</a><a href="#standings">Tabele</a><a href="#stats">Statystyki</a><a href="#clubs">Drużyny</a><a href="#news">Newsy</a></nav>
+<div class="header-right"><span class="status-dot"></span><span>SEZON 2026/27</span></div>
+</div></header>
+<main id="home">
+<section class="hero-section"><div class="container hero-grid"><div class="hero-copy">
+<div class="eyebrow"><span class="eyebrow-line"></span> PIŁKA NOŻNA. BEZ CHAOSU.</div>
+<h1>Wszystko, co ważne<br>w świecie <em>futbolu.</em></h1>
+<p>Wyniki, terminarze, tabele i statystyki najważniejszych europejskich rozgrywek. Jedno miejsce. Cała piłka.</p>
+<div class="hero-actions"><a class="btn btn-gold" href="#matches">Sprawdź mecze <span>↗</span></a><a class="text-link" href="#standings">Zobacz tabele <span>→</span></a></div>
+<div class="hero-meta"><span><b>06</b> ROZGRYWEK</span><i></i><span><b>01</b> CENTRUM FUTBOLU</span></div>
+</div><div class="hero-visual"><div class="visual-glow"></div><div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div><div class="football"><i class="pentagon p1"></i><i class="pentagon p2"></i><i class="pentagon p3"></i><i class="pentagon p4"></i><i class="pentagon p5"></i></div><div class="visual-tag"><span class="status-dot"></span>TWOJE CENTRUM PIŁKARSKIE</div><div class="visual-number">L<span>/</span>26</div></div></div></section>
+<section class="ticker-wrap"><div class="container ticker"><span class="ticker-label">LIGIVO / CENTRUM</span><span>PREMIER LEAGUE</span><b>✦</b><span>LA LIGA</span><b>✦</b><span>BUNDESLIGA</span><b>✦</b><span>SERIE A</span><b>✦</b><span>LIGUE 1</span><b>✦</b><span>LIGA MISTRZÓW</span></div></section>
+<section class="section container" id="matches"><div class="section-heading"><div><div class="eyebrow">CENTRUM MECZOWE</div><h2>Mecze <em>i wyniki</em></h2><p class="section-sub">Wybierz rozgrywki i dzień, aby sprawdzić spotkania.</p></div><div class="section-index">01 <span>/ 05</span></div></div>
+<div class="toolbar"><div class="league-pills" id="match-leagues"></div><div class="date-tools"><button class="icon-btn" id="date-prev" aria-label="Poprzedni dzień">‹</button><input id="match-date" type="date"><button class="icon-btn" id="date-next" aria-label="Następny dzień">›</button><button class="today-btn" id="date-today">DZIŚ</button></div></div>
+<div class="match-list" id="match-list"><div class="loading-state">Ładowanie spotkań...</div></div><div class="data-note" id="match-note">Dane meczowe są pobierane z zewnętrznego źródła.</div></section>
+<section class="dark-panel" id="standings"><div class="container section"><div class="section-heading light-heading"><div><div class="eyebrow">UKŁAD SIŁ</div><h2>Tabele <em>ligowe</em></h2><p class="section-sub">Aktualna klasyfikacja wybranych rozgrywek.</p></div><div class="section-index">02 <span>/ 05</span></div></div>
+<div class="toolbar table-toolbar"><div class="league-pills" id="table-leagues"></div><span class="season-chip" id="season-label">BIEŻĄCY SEZON</span></div>
+<div class="table-card"><div class="table-card-head"><div><span class="table-kicker">KLASYFIKACJA</span><h3 id="table-title">Premier League</h3></div><span class="table-season" id="table-season">2026/27</span></div><div class="table-scroll"><table><thead><tr><th>#</th><th>DRUŻYNA</th><th>M</th><th>W</th><th>R</th><th>P</th><th>BZ</th><th>BS</th><th>RB</th><th>PKT</th></tr></thead><tbody id="table-body"><tr><td colspan="10" class="loading-cell">Ładowanie tabeli...</td></tr></tbody></table></div><div class="table-foot"><span>Źródło danych: API</span><span>Pozycje i punkty zgodnie z danymi dostawcy</span></div></div></div></section>
+<section class="section container" id="stats"><div class="section-heading"><div><div class="eyebrow">LICZBY MÓWIĄ</div><h2>Statystyki <em>rozgrywek</em></h2><p class="section-sub">Najważniejsze liczby obliczone na podstawie aktualnej tabeli.</p></div><div class="section-index">03 <span>/ 05</span></div></div><div class="stats-grid" id="stats-grid"><div class="stat-card"><span>ŁADOWANIE</span><strong>—</strong><small>Pobieranie danych</small></div></div><p class="data-note">Statystyki drużynowe są wyliczane z tabeli ligi. Ta wersja nie udaje, że posiada nieudostępnione dane o strzelcach czy asystach.</p></section>
+<section class="section container" id="clubs"><div class="section-heading"><div><div class="eyebrow">POZNAJ ZESPOŁY</div><h2>Kluby <em>i składy</em></h2><p class="section-sub">Wybierz ligę i klub, aby zobaczyć dostępny skład zawodników.</p></div><div class="section-index">04 <span>/ 05</span></div></div><div class="club-controls"><label>ROZGRYWKI<select id="club-league"></select></label><label>KLUB<select id="club-select"><option>Najpierw wybierz ligę</option></select></label></div><div class="squad-grid" id="squad-grid"><div class="news-empty">Wybierz klub, aby załadować skład.</div></div></section>
+<section class="news-section" id="news"><div class="container section"><div class="section-heading"><div><div class="eyebrow">ZE ŚWIATA FUTBOLU</div><h2>Ostatnie <em>wiadomości</em></h2><p class="section-sub">Nagłówki z podłączonego kanału RSS, z linkami do oryginalnych publikacji.</p></div><div class="section-index">05 <span>/ 05</span></div></div><div class="news-grid" id="news-grid"><div class="news-empty">Kanał wiadomości nie został jeszcze skonfigurowany.</div></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="brand" href="#home"><span class="brand-mark">L</span><span>LIGI<span class="brand-gold">VO</span></span></a><p>Piłka nożna. Wszystko w jednym miejscu.</p><a class="back-top" href="#home">DO GÓRY ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> LIGIVO</span><span>Projekt niezależny. Znaki i nazwy klubów należą do ich właścicieli.</span><span id="api-status">SPRAWDZANIE SERWERA...</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
